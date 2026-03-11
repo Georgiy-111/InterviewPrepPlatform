@@ -1,0 +1,14 @@
+# Rider
+.idea/
+
+# Build
+bin/
+obj/
+
+# Visual Studio
+.vs/
+
+# User files
+*.user
+*.suo
+*.DotSettings.user
